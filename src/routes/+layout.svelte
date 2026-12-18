@@ -122,8 +122,10 @@
 			target="_blank"
 			rel="noreferrer"
 			aria-label="Adrian Gast's Website (opens in new tab)"
-			class="p-0">Adrian Gast</Button
-		> | v{version}
+			class="p-0"
+		>
+			Adrian Gast
+		</Button> | v{version}
 	</p>
 {/snippet}
 

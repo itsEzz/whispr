@@ -87,8 +87,9 @@
 											{:else}
 												<Eye aria-hidden="true" />
 											{/if}
-											<span class="sr-only">{showPassword ? 'Hide password' : 'Show password'}</span
-											>
+											<span class="sr-only">
+												{showPassword ? 'Hide password' : 'Show password'}
+											</span>
 										</Button>
 									</div>
 								{/if}

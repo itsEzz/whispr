@@ -113,13 +113,13 @@
 			<PopoverBadge variant="secondary" label="View whispr copy button settings" id="copy-badge">
 				{#snippet content()}
 					<Copy size={16} aria-hidden="true" />
-					<span
-						>{#if createdWhispr.showCopyButton}
+					<span>
+						{#if createdWhispr.showCopyButton}
 							Visible
 						{:else}
 							Hidden
-						{/if}</span
-					>
+						{/if}
+					</span>
 				{/snippet}
 				{#snippet popoverContent()}
 					<p class="text-foreground/90 text-sm">
@@ -134,13 +134,13 @@
 			>
 				{#snippet content()}
 					<Download size={16} aria-hidden="true" />
-					<span
-						>{#if createdWhispr.showDownloadButton}
+					<span>
+						{#if createdWhispr.showDownloadButton}
 							Visible
 						{:else}
 							Hidden
-						{/if}</span
-					>
+						{/if}
+					</span>
 				{/snippet}
 				{#snippet popoverContent()}
 					<p class="text-foreground/90 text-sm wrap-break-word">
